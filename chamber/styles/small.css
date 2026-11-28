@@ -36,7 +36,6 @@ img, svg {
     overflow: hidden;
     border-radius: 8px;
     background: #e7e9ee;
-    box-shadow: 0 1px 3px #17203322;
 }
 
 .business-card h2 {
@@ -471,7 +470,6 @@ main {
     border-top: 4px solid var(--red);
     border-radius: 7px;
     background: var(--headerbg);
-    box-shadow: 0 1px 3px #17203322;
 }
 
 .spotlight-card h3 {
@@ -553,4 +551,172 @@ main {
 .forecast-heading {
     margin: 0.8rem 0 0.5rem;
     font-size: 0.95rem;
+}
+
+/* Join and application confirmation */
+.join-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.join-form {
+    display: grid;
+    gap: 0.85rem;
+    padding: 1rem;
+    border-radius: 7px;
+    background: var(--headerbg);
+}
+
+.join-form label {
+    display: grid;
+    gap: 0.3rem;
+    color: var(--blue);
+    font-weight: 600;
+}
+
+.join-form input:not([type="hidden"]):not([type="submit"]),
+.join-form select,
+.join-form textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.6rem;
+    border: 1px solid #8793a8;
+    border-radius: 4px;
+    background: white;
+    color: #172033;
+    font: inherit;
+}
+
+.join-form textarea {
+    resize: vertical;
+}
+
+.join-form input[type="submit"] {
+    justify-self: start;
+    padding: 0.7rem 1.2rem;
+    border: 0;
+    border-radius: 4px;
+    background: var(--red);
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.membership-levels {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.membership-card {
+    padding: 1rem;
+    border-top: 4px solid var(--red);
+    border-radius: 7px;
+    background: var(--headerbg);
+    opacity: 0;
+    animation: membership-arrive 0.65s ease-out forwards;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+.membership-card:nth-child(4) {
+    animation-delay: 0.45s;
+}
+
+.membership-card h2 {
+    margin: 0 0 0.35rem;
+    color: var(--blue);
+    font-size: 1.15rem;
+}
+
+.membership-card p {
+    margin: 0 0 0.55rem;
+}
+
+.membership-card a {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+dialog {
+    width: min(90%, 480px);
+    padding: 1.4rem;
+    border: 0;
+    border-top: 5px solid var(--red);
+    border-radius: 7px;
+}
+
+dialog::backdrop {
+    background: #17203399;
+}
+
+dialog h2 {
+    margin-top: 0;
+    color: var(--blue);
+}
+
+dialog button {
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 4px;
+    background: var(--blue);
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.application-summary {
+    max-width: 680px;
+    margin: 1.5rem 0;
+    padding: 1.2rem;
+    border-left: 5px solid var(--red);
+    border-radius: 5px;
+    background: var(--headerbg);
+}
+
+.application-summary h2 {
+    margin-top: 0;
+    color: var(--blue);
+}
+
+.application-summary dl {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.7fr) 1.3fr;
+    gap: 0.6rem 1rem;
+    margin: 0;
+}
+
+.application-summary dt {
+    font-weight: 700;
+}
+
+.application-summary dd {
+
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+@keyframes membership-arrive {
+    from { 
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+        opacity: 1;
+    }
 }
