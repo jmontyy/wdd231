@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Become a member of the Faux Dallas Chamber of Commerce.">
+    <meta name="author" content="Josh Montgomery">
+    <meta property="og:title" content="Join | Faux Dallas Chamber of Commerce">
+    <meta property="og:description" content="Explore membership levels and join the Faux Dallas Chamber of Commerce.">
+    <meta property="og:type" content="website">
+    <title>Join | Faux Dallas Chamber of Commerce</title>
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/join.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <a class="brand" href="index.html">
+                <img src="images/favicon.ico" alt="" width="42" height="42">
+                <span>Faux Dallas Chamber of Commerce</span>
+            </a>
+            <button class="nav-toggle" type="button">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav id="main-nav" class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="directory.html">Directory</a>
+            <a href="join.html" class="selected">Join</a>
+            <a href="discover.html">Discover</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Join the Chamber</h1>
+        <div class="join-layout">
+            <form class="join-form" method="get" action="thankyou.html">
+                <label>First name
+                    <input type="text" name="first-name" title="Enter your first name" autocomplete="given-name" required>
+                </label>
+                <label>Last name
+                    <input type="text" name="last-name" title="Enter your last name" autocomplete="family-name" required>
+                </label>
+                <label>Organizational title
+                    <input type="text" name="organization-title" title="Enter your title within the organization (at least seven letters, spaces, or hyphens)" autocomplete="organization-title" pattern="[A-Za-z -]{7,}" >
+                </label>
+                <label>Email address
+                    <input type="email" name="email" title="Enter your email address" autocomplete="email" placeholder="name@example.com" required>
+                </label>
+                <label>Mobile phone number
+                    <input type="tel" name="mobile" title="Enter your mobile phone number" autocomplete="tel" required>
+                </label>
+                <label>Business/organization name
+                    <input type="text" name="organization" title="Enter your business or organization name" autocomplete="organization" required>
+                </label>
+                <label>Membership level
+                    <select name="membership" title="Choose a membership level" required>
+                        <option value="" selected disabled>Select a membership level</option>
+                        <option value="np">NP Membership — No fee</option>
+                        <option value="bronze">Bronze Membership</option>
+                        <option value="silver">Silver Membership</option>
+                        <option value="gold">Gold Membership</option>
+                    </select>
+                </label>
+                <label>Business/organization description
+                    <textarea name="description" title="Describe your business or organization" rows="5"></textarea>
+                </label>
+                <input type="hidden" name="timestamp" id="timestamp">
+                <input type="submit" value="Submit Application">
+            </form>
+
+            <section class="membership-levels" aria-label="Membership levels">
+                <article class="membership-card">
+                    <h2>NP Membership</h2>
+                    <p>For eligible nonprofit organizations.</p>
+                    <a href="#np-details" data-dialog="np-details">View benefits</a>
+                </article>
+                <article class="membership-card">
+                    <h2>Bronze Membership</h2>
+                    <p>Build connections and grow visibility.</p>
+                    <a href="#bronze-details" data-dialog="bronze-details">View benefits</a>
+                </article>
+                <article class="membership-card">
+                    <h2>Silver Membership</h2>
+                    <p>More opportunities to promote your business.</p>
+                    <a href="#silver-details" data-dialog="silver-details">View benefits</a>
+                </article>
+                <article class="membership-card">
+                    <h2>Gold Membership</h2>
+                    <p>Premium exposure and chamber access.</p>
+                    <a href="#gold-details" data-dialog="gold-details">View benefits</a>
+                </article>
+            </section>
+        </div>
+
+        <dialog id="np-details">
+            <h2>NP Membership Benefits</h2>
+            <p>No membership fee for nonprofit organizations. Includes chamber networking opportunities, member directory listing, and access to select community resources.</p>
+            <button type="button" class="dialog-close">Close</button>
+        </dialog>
+        <dialog id="bronze-details">
+            <h2>Bronze Membership Benefits</h2>
+            <p>Includes a member directory listing, monthly networking opportunities, member event rates, and introductory business workshops.</p>
+            <button type="button" class="dialog-close">Close</button>
+        </dialog>
+        <dialog id="silver-details">
+            <h2>Silver Membership Benefits</h2>
+            <p>Includes all Bronze benefits, discounted event sponsorships, quarterly promotional opportunities, and priority access to selected training sessions.</p>
+            <button type="button" class="dialog-close">Close</button>
+        </dialog>
+        <dialog id="gold-details">
+            <h2>Gold Membership Benefits</h2>
+            <p>Includes all Silver benefits, premium event discounts, homepage spotlight opportunities, priority event sponsorship, and exclusive leadership networking events.</p>
+            <button type="button" class="dialog-close">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <p><strong>Faux Dallas Chamber of Commerce</strong></p>
+            <p>10 Main St</p>
+            <p>Dallas, TX 75201</p>
+            <p>example@example.com</p>
+            <p>(214) 153-1474</p>
+        </div>
+        <div class="social-links">
+            <a href="https://www.youtube.com/" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+            </a>
+            <a href="https://x.com/" aria-label="X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.9 2h6.5l4.4 6.9L18.9 2Zm-1.1 18h1.7L7.4 3.9H5.6L17.8 20Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2ZM8 18.8H5V9.2h3v9.6ZM6.5 7.9a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4Zm12.3 10.9h-3v-4.7c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4v4.8h-3V9.2h2.9v1.3h.1a3.2 3.2 0 0 1 2.8-1.5c3 0 3.5 2 3.5 4.5v5.3Z"/></svg>
+            </a>
+        </div>
+        <div class="footer-project">
+            <p>WDD 231 Class Project</p>
+            <p>Josh Montgomery</p>
+            <p>© <span id="current-year"></span> Faux Dallas Chamber of Commerce</p>
+            <p id="lastModified" class="last-modified">Last modified: </p>
+        </div>
+    </footer>
+</body>
+</html>
