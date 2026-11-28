@@ -169,7 +169,7 @@ img, svg {
     display: flex;
     gap: 0.8rem;
     padding: 0.75rem 0;
-    border-top: 1px solid #cbd2df;
+    border-top: 1px solid #e7e9ee;
 }
 
 .event-item h3 {
@@ -654,7 +654,7 @@ dialog {
 }
 
 dialog::backdrop {
-    background: #17203399;
+    background: #172033;
 }
 
 dialog h2 {
