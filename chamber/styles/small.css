@@ -720,3 +720,63 @@ dialog button {
         opacity: 1;
     }
 }
+
+#discover-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-areas:
+        "arboretum"
+        "art"
+        "perot"
+        "park"
+        "reunion"
+        "sixth"
+        "aquarium"
+        "lake";
+}
+
+#discover-grid article {
+    display: grid;
+    gap: 0.65rem;
+    padding: 0.85rem;
+    grid-template-areas: "title" "photo" "address" "description" "button";
+    grid-template-rows: auto auto auto 1fr auto;
+    min-width: 0;
+}
+
+#discover-grid h2 { 
+    grid-area: title; padding: 0; text-align: left;
+}
+
+#discover-grid figure { 
+    grid-area: photo; 
+    margin: 0; overflow: hidden;
+}
+
+#discover-grid address {
+    grid-area: address;
+    font-style: normal;
+}
+
+#discover-grid p {
+    grid-area: description;
+    margin: 0;
+}
+
+#discover-grid button {
+    grid-area: button;
+    border: 0;
+    cursor: pointer;
+}
+
+#discover-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#visit-message {
+    background: var(--headerbg);
+    border-left: 4px solid var(--red);
+    padding: 0.75rem;
+}
