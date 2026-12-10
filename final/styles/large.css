@@ -1,0 +1,42 @@
+@media (min-width: 48rem) {
+    #menu {
+        display: none;
+    }
+
+    nav,
+    nav.open {
+        width: auto;
+        display: flex;
+        flex-direction: row;
+        gap: .75rem;
+    }
+
+    .home {
+        display: grid;
+        align-content: center;
+    }
+
+    .intro {
+        grid-template-columns: 1.2fr 1fr;
+    }
+
+    .home .actions {
+        flex-direction: row;
+    }
+
+    .filters {
+        grid-template-columns: minmax(12rem, 1fr) auto;
+    }
+
+    .editor {
+        grid-template-columns: 1.1fr 1fr;
+    }
+
+    .editor form {
+        grid-area: 1 / 1;
+    }
+
+    .editor .preview {
+        grid-area: 1 / 2;
+    }
+}

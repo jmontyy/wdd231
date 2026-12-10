@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Terra Blade",
+        "img": "images/terra-blade.png",
+        "tier": 0,
+        "class": "Melee"
+    },
+    {
+        "name": "Night's Edge",
+        "img": "images/nights-edge.png",
+        "tier": 1,
+        "class": "Melee"
+    },
+    {
+        "name": "Enchanted Sword",
+        "img": "images/enchanted-sword.png",
+        "tier": 2,
+        "class": "Melee"
+    },
+    {
+        "name": "Muramasa",
+        "img": "images/muramasa.png",
+        "tier": 3,
+        "class": "Melee"
+    },
+    {
+        "name": "Megashark",
+        "img": "images/megashark.png",
+        "tier": 0,
+        "class": "Ranged"
+    },
+    {
+        "name": "Phoenix Blaster",
+        "img": "images/phoenix-blaster.png",
+        "tier": 1,
+        "class": "Ranged"
+    },
+    {
+        "name": "Minishark",
+        "img": "images/minishark.png",
+        "tier": 2,
+        "class": "Ranged"
+    },
+    {
+        "name": "The Undertaker",
+        "img": "images/the-undertaker.png",
+        "tier": 3,
+        "class": "Ranged"
+    },
+    {
+        "name": "Razorblade Typhoon",
+        "img": "images/razorblade-typhoon.png",
+        "tier": 0,
+        "class": "Magic"
+    },
+    {
+        "name": "Crystal Serpent",
+        "img": "images/crystal-serpent.png",
+        "tier": 1,
+        "class": "Magic"
+    },
+    {
+        "name": "Water Bolt",
+        "img": "images/water-bolt.png",
+        "tier": 2,
+        "class": "Magic"
+    },
+    {
+        "name": "Amethyst Staff",
+        "img": "images/amethyst-staff.png",
+        "tier": 3,
+        "class": "Magic"
+    },
+    {
+        "name": "Stardust Dragon Staff",
+        "img": "images/stardust-dragon-staff.png",
+        "tier": 0,
+        "class": "Summon"
+    },
+    {
+        "name": "Blade Staff",
+        "img": "images/blade-staff.png",
+        "tier": 1,
+        "class": "Summon"
+    },
+    {
+        "name": "Imp Staff",
+        "img": "images/imp-staff.png",
+        "tier": 2,
+        "class": "Summon"
+    }
+]

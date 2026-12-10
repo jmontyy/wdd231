@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Preview a Terraria weapon and contribute its image, class, and tier to your local armory.">
+    <meta name="author" content="Josh Montgomery">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Terraria Armory">
+    <meta property="og:title" content="Terraria Armory | Contribute">
+    <meta property="og:description"
+        content="Preview a Terraria weapon and contribute its image, class, and tier to your local armory.">
+    <meta property="og:url" content="https://jmontyy.github.io/wdd231/final/submit.html">
+    <meta property="og:image" content="https://jmontyy.github.io/wdd231/final/images/terra-blade.png">
+    <meta property="og:image:alt" content="Terra Blade weapon sprite.">
+    <title>Terraria Armory | Contribute</title>
+    <link rel="icon" href="images/terra-blade.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=Roboto:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script type="module" src="scripts/submit.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="bar">
+            <a class="brand" href="index.html"><img src="images/terra-blade.png" alt="" width="46" height="54">Terraria
+                Armory</a>
+            <button id="menu" title="Open navigation menu">☰</button>
+            <nav id="nav"><a href="index.html">Home</a><a href="list.html">Tierlist</a><a href="submit.html"
+                    class="current">Contribute</a></nav>
+        </div>
+    </header>
+    <main id="main">
+        <h1>Contribute</h1>
+        <p>Add a weapon to the tierlist saved in this browser.</p>
+        <div class="editor">
+            <section class="preview">
+                <h2>Card preview</h2>
+                <div id="preview"></div>
+            </section>
+            <form method="get" action="confirmation.html" id="entry">
+                <label>Weapon name<input name="name" maxlength="80" required pattern=".*\S.*"
+                        placeholder="e.g. Terra Blade"></label>
+                <div class="pair"><label>Class<select name="class">
+                            <option>Melee</option>
+                            <option>Ranged</option>
+                            <option>Magic</option>
+                            <option>Summon</option>
+                        </select></label>
+                    <label>Tier<input name="tier" type="number" value="0" min="0" max="999" step="1" required></label>
+                </div>
+                <small id="tier-help">Tier must be a whole number</small>
+                <label>Weapon image URL<input type="url" name="img" pattern="https://.+" required
+                        placeholder="https://…"></label>
+                <small id="image-help">Use a direct HTTPS link to the weapon image.</small>
+                <button class="primary" type="submit">Submit weapon</button>
+            </form>
+        </div>
+        <dialog id="confirm">
+            <h2 id="confirm-title">Add this weapon?</h2>
+            <p id="summary"></p>
+            <div class="actions"><button data-close autofocus>Keep editing</button><button id="save"
+                    class="primary">Save weapon</button></div>
+        </dialog>
+    </main>
+    <footer>
+        <div class="bar"><span>Terraria Armory</span>
+            <div><a href="https://terraria.wiki.gg/">Terraria Wiki</a><a href="https://terraria.org/">Official Terraria
+                    site</a><a href="attributions.html">Attributions</a><button class="link" id="clear">Clear saved
+                    weapons</button></div>
+        </div>
+    </footer>
+    <dialog id="clear-dialog">
+        <h2 id="clear-title">Clear saved weapons?</h2>
+        <p>This removes your contributions from this browser. The original 15 weapons stay in the armory.</p>
+        <div class="actions"><button data-close autofocus>Cancel</button><button id="erase">Clear weapons</button></div>
+    </dialog>
+    <p id="notice"></p>
+</body>
+
+</html>

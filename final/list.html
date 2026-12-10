@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Search Terraria weapons and compare tier rankings across the four weapon classes.">
+    <meta name="author" content="Josh Montgomery">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Terraria Armory">
+    <meta property="og:title" content="Terraria Armory | Tierlist">
+    <meta property="og:description"
+        content="Search Terraria weapons and compare tier rankings across the four weapon classes.">
+    <meta property="og:url" content="https://jmontyy.github.io/wdd231/final/list.html">
+    <meta property="og:image" content="https://jmontyy.github.io/wdd231/final/images/terra-blade.png">
+    <meta property="og:image:alt" content="Terra Blade weapon sprite.">
+    <title>Terraria Armory | Tierlist</title>
+    <link rel="icon" href="images/terra-blade.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=Roboto:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script type="module" src="scripts/list.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="bar">
+            <a class="brand" href="index.html"><img src="images/terra-blade.png" alt="" width="46" height="54">Terraria
+                Armory</a>
+            <button id="menu" title="Open navigation menu">☰</button>
+            <nav id="nav"><a href="index.html">Home</a><a href="list.html" class="current">Tierlist</a><a
+                    href="submit.html">Contribute</a></nav>
+        </div>
+    </header>
+    <main id="main">
+        <h1>Weapon tierlist</h1>
+        <p>Browse by class or search for a weapon</p>
+        <div class="filters"><label>Weapon name<input type="search" id="search" placeholder="Search weapons"></label>
+            <fieldset>
+                <legend>Weapon classes</legend>
+                <div class="buttons"><button type="button" class="selected">Melee</button><button type="button"
+                        class="selected">Ranged</button><button type="button" class="selected">Magic</button><button
+                        type="button" class="selected">Summon</button></div>
+            </fieldset>
+        </div>
+        <p id="count"></p>
+        <div id="tiers"></div>
+    </main>
+    <footer>
+        <div class="bar"><span>Terraria Armory</span>
+            <div><a href="https://terraria.wiki.gg/">Terraria Wiki</a><a href="https://terraria.org/">Official Terraria
+                    site</a><a href="attributions.html">Attributions</a><button class="link" id="clear">Clear saved
+                    weapons</button></div>
+        </div>
+    </footer>
+    <dialog id="clear-dialog">
+        <h2 id="clear-title">Clear saved weapons?</h2>
+        <p>This removes your contributions from this browser. The original 15 weapons stay in the armory.</p>
+        <div class="actions"><button data-close autofocus>Cancel</button><button id="erase">Clear weapons</button></div>
+    </dialog>
+    <p id="notice"></p>
+</body>
+
+</html>
